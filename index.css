@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1{
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.first-div{
+    background-color: gainsboro;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+form input{
+    height: 25px;
+}
+
+.btn{
+    padding: 8px 16px;
+    border: none;
+    background-color: #e36414;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 12px;
+}
+
+table{
+    margin-top: 20px;
+}
+
+thead{
+    background-color: #0f4c5c;
+    color: #e36414;
+    border-collapse: none;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+table th{
+    padding: 18px;
+    font-size: 22px;
+}
+
+
+table td{
+    padding: 20px;
+    font-size: 18px;
+    border-bottom: 3px solid #ccc;
+    text-align: center;
+}
+
+
+.tr:hover{
+    background-color: #6f949d;
+
+}
+
+.search-input{
+    height: 30px;
+    border: 2px solid;
+    margin-top: 10px;
+}

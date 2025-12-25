@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Custome Table</h1>
+        <div class="first-div">
+            <h2>Add Item</h2>
+            <form  method="POST" id="form-container">
+                <input type="text" placeholder="Enter Name" id="name">
+                <input type="text" placeholder="Enter Category" id="category">
+                <input type="number" placeholder="Enter Year" id="year">
+                <button class="btn" type="submit" id="btn"> And Item</button>
+            </form>
+        </div>
+        <h2>Search for Item...</h2>
+        <input type="search" class="search-input" id="search-input" placeholder="Search for names..">
+        <table class="table-content">
+            <thead>
+                <th>S.no</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Year</th>
+                <th>Edit Entry</th>
+                <th>Delete Entry</th>
+            </thead>
+            <tbody class="body-table">
+
+            </tbody>
+        </table>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
